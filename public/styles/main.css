@@ -1,0 +1,48 @@
+textarea {
+  width: 40%; /* Full width of its parent */
+  height: 150px; /* Initial height */
+  padding: 10px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px; /* Rounded corners */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background-color: #f9f9f9;
+  resize: vertical; /* Allow only vertical resizing */
+}
+
+.blog-post-container {
+  max-width: 800px; /* Limit the width of the container for readability */
+  margin: 0 auto; /* Center the container on the page */
+  padding: 20px; /* Add some internal spacing */
+  background-color: #ffffff; /* White background for the container */
+  border: 1px solid #e0e0e0; /* Subtle border */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+  border-radius: 8px; /* Rounded corners */
+}
+
+.date {
+  font-weight: 500;
+}
+
+.authorname {
+  font-weight: 500;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cover {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.cover video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
